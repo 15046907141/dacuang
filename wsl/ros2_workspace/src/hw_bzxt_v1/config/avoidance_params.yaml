@@ -1,0 +1,14 @@
+hw_bzxt_v1:
+  ros__parameters:
+    vehicle_name: "PX4"
+    safety_distance: 2.0
+    obstacle_detection_range: 15.0
+    voxel_leaf_size: 0.1
+    ground_removal_threshold: 0.15
+    cluster_tolerance: 0.3
+    min_cluster_size: 5
+    grid_resolution: 0.5
+    grid_width: 40
+    grid_height: 40
+    avoidance_mode: 1
+    update_rate: 10.0

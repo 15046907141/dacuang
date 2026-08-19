@@ -1,0 +1,9 @@
+geometry_msgs/PoseStamped start
+geometry_msgs/PoseStamped goal
+sensor_msgs/PointCloud2 obstacles
+
+---
+
+nav_msgs/Path path
+bool success
+string message
