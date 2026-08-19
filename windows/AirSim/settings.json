@@ -1,0 +1,399 @@
+{
+    "SettingsVersion": 1.2,
+    "SimMode": "Multirotor",
+    "ClockType": "SteppableClock",
+    "Vehicles": {
+        "PX4": {
+            "VehicleType": "PX4Multirotor",
+            "UseTcp": true,
+            "TcpPort": 4560,
+            "LocalHostIp": "172.22.112.1",
+            "Sensors": {
+                "Imu": {
+                    "SensorType": 2,
+                    "Enabled": true,
+                    "X": 0.0,
+                    "Y": 0.0,
+                    "Z": 0.0,
+                    "Yaw": 0,
+                    "Pitch": 0,
+                    "Roll": 0,
+                    "AngularRandomWalk": 0.3,
+                    "GyroBiasStabilityTau": 500,
+                    "GyroBiasStability": 4.6,
+                    "VelocityRandomWalk": 0.24,
+                    "AccelBiasStabilityTau": 800,
+                    "AccelBiasStability": 36,
+                    "UpdateFrequency": 100
+                },
+                "Magnetometer": {
+                    "SensorType": 4,
+                    "Enabled": true,
+                    "X": 0.0,
+                    "Y": 0.0,
+                    "Z": -0.06,
+                    "Yaw": 0,
+                    "Pitch": 0,
+                    "Roll": 0,
+                    "UpdateFrequency": 20
+                },
+                "Barometer": {
+                    "SensorType": 1,
+                    "Enabled": true,
+                    "X": 0.0,
+                    "Y": 0.0,
+                    "Z": -0.05,
+                    "PressureFactorSigma": 0.0001825,
+                    "UpdateFrequency": 20
+                },
+                "Gps": {
+                    "SensorType": 3,
+                    "Enabled": true,
+                    "X": 0.0,
+                    "Y": 0.0,
+                    "Z": -0.1,
+                    "EphTimeConstant": 0.9,
+                    "EpvTimeConstant": 0.9,
+                    "EphInitial": 25,
+                    "EpvInitial": 25,
+                    "EphFinal": 2.5,
+                    "EpvFinal": 3.5,
+                    "EphMin3d": 3,
+                    "EphMin2d": 4,
+                    "UpdateLatency": 0.05,
+                    "UpdateFrequency": 20,
+                    "StartupDelay": 1
+                },
+                "LidarFront": {
+                    "SensorType": 6,
+                    "Enabled": true,
+                    "X": 0.12,
+                    "Y": 0.0,
+                    "Z": 0.0,
+                    "Yaw": 0,
+                    "Pitch": 0,
+                    "Roll": 0,
+                    "NumberOfChannels": 8,
+                    "Range": 40,
+                    "PointsPerSecond": 25000,
+                    "RotationsPerSecond": 7,
+                    "HorizontalFOVStart": -60,
+                    "HorizontalFOVEnd": 60,
+                    "VerticalFOVUpper": 45,
+                    "VerticalFOVLower": -45,
+                    "DrawDebugPoints": true,
+                    "DataFrame": "VehicleInertialFrame",
+                    "UpdateFrequency": 20
+                },
+                "LidarBack": {
+                    "SensorType": 6,
+                    "Enabled": true,
+                    "X": -0.12,
+                    "Y": 0.0,
+                    "Z": 0.0,
+                    "Yaw": 180,
+                    "Pitch": 0,
+                    "Roll": 0,
+                    "NumberOfChannels": 8,
+                    "Range": 40,
+                    "PointsPerSecond": 25000,
+                    "RotationsPerSecond": 7,
+                    "HorizontalFOVStart": -60,
+                    "HorizontalFOVEnd": 60,
+                    "VerticalFOVUpper": 45,
+                    "VerticalFOVLower": -45,
+                    "DrawDebugPoints": true,
+                    "DataFrame": "VehicleInertialFrame",
+                    "UpdateFrequency": 20
+                },
+                "LidarLeft": {
+                    "SensorType": 6,
+                    "Enabled": true,
+                    "X": 0.0,
+                    "Y": -0.12,
+                    "Z": 0.0,
+                    "Yaw": -90,
+                    "Pitch": 0,
+                    "Roll": 0,
+                    "NumberOfChannels": 8,
+                    "Range": 40,
+                    "PointsPerSecond": 25000,
+                    "RotationsPerSecond": 7,
+                    "HorizontalFOVStart": -60,
+                    "HorizontalFOVEnd": 60,
+                    "VerticalFOVUpper": 45,
+                    "VerticalFOVLower": -45,
+                    "DrawDebugPoints": true,
+                    "DataFrame": "VehicleInertialFrame",
+                    "UpdateFrequency": 20
+                },
+                "LidarRight": {
+                    "SensorType": 6,
+                    "Enabled": true,
+                    "X": 0.0,
+                    "Y": 0.12,
+                    "Z": 0.0,
+                    "Yaw": 90,
+                    "Pitch": 0,
+                    "Roll": 0,
+                    "NumberOfChannels": 8,
+                    "Range": 40,
+                    "PointsPerSecond": 25000,
+                    "RotationsPerSecond": 7,
+                    "HorizontalFOVStart": -60,
+                    "HorizontalFOVEnd": 60,
+                    "VerticalFOVUpper": 45,
+                    "VerticalFOVLower": -45,
+                    "DrawDebugPoints": true,
+                    "DataFrame": "VehicleInertialFrame",
+                    "UpdateFrequency": 20
+                },
+                "LidarUp": {
+                    "SensorType": 6,
+                    "Enabled": true,
+                    "X": 0.0,
+                    "Y": 0.0,
+                    "Z": -0.07,
+                    "Yaw": 0,
+                    "Pitch": 90,
+                    "Roll": 0,
+                    "NumberOfChannels": 8,
+                    "Range": 40,
+                    "PointsPerSecond": 25000,
+                    "RotationsPerSecond": 7,
+                    "HorizontalFOVStart": -60,
+                    "HorizontalFOVEnd": 60,
+                    "VerticalFOVUpper": 45,
+                    "VerticalFOVLower": -45,
+                    "DrawDebugPoints": true,
+                    "DataFrame": "VehicleInertialFrame",
+                    "UpdateFrequency": 20
+                },
+                "LidarDown": {
+                    "SensorType": 6,
+                    "Enabled": true,
+                    "X": 0.0,
+                    "Y": 0.0,
+                    "Z": 0.05,
+                    "Yaw": 0,
+                    "Pitch": -90,
+                    "Roll": 0,
+                    "NumberOfChannels": 8,
+                    "Range": 40,
+                    "PointsPerSecond": 25000,
+                    "RotationsPerSecond": 7,
+                    "HorizontalFOVStart": -60,
+                    "HorizontalFOVEnd": 60,
+                    "VerticalFOVUpper": 45,
+                    "VerticalFOVLower": -45,
+                    "DrawDebugPoints": true,
+                    "DataFrame": "VehicleInertialFrame",
+                    "UpdateFrequency": 20
+                },
+                "DistanceFront": {
+                    "SensorType": 5,
+                    "Enabled": true,
+                    "X": 0.11,
+                    "Y": 0.0,
+                    "Z": 0.01,
+                    "Yaw": 0,
+                    "Pitch": 0,
+                    "Roll": 0,
+                    "MinDistance": 0.02,
+                    "MaxDistance": 10,
+                    "DrawDebugPoints": true,
+                    "ExternalController": true,
+                    "UpdateFrequency": 15
+                },
+                "DistanceBack": {
+                    "SensorType": 5,
+                    "Enabled": true,
+                    "X": -0.11,
+                    "Y": 0.0,
+                    "Z": 0.01,
+                    "Yaw": 180,
+                    "Pitch": 0,
+                    "Roll": 0,
+                    "MinDistance": 0.02,
+                    "MaxDistance": 10,
+                    "DrawDebugPoints": true,
+                    "ExternalController": true,
+                    "UpdateFrequency": 15
+                },
+                "DistanceLeft": {
+                    "SensorType": 5,
+                    "Enabled": true,
+                    "X": 0.0,
+                    "Y": -0.11,
+                    "Z": 0.01,
+                    "Yaw": -90,
+                    "Pitch": 0,
+                    "Roll": 0,
+                    "MinDistance": 0.02,
+                    "MaxDistance": 10,
+                    "DrawDebugPoints": true,
+                    "ExternalController": true,
+                    "UpdateFrequency": 15
+                },
+                "DistanceRight": {
+                    "SensorType": 5,
+                    "Enabled": true,
+                    "X": 0.0,
+                    "Y": 0.11,
+                    "Z": 0.01,
+                    "Yaw": 90,
+                    "Pitch": 0,
+                    "Roll": 0,
+                    "MinDistance": 0.02,
+                    "MaxDistance": 10,
+                    "DrawDebugPoints": true,
+                    "ExternalController": true,
+                    "UpdateFrequency": 15
+                },
+                "DistanceUp": {
+                    "SensorType": 5,
+                    "Enabled": true,
+                    "X": 0.03,
+                    "Y": 0.0,
+                    "Z": -0.06,
+                    "Yaw": 0,
+                    "Pitch": 90,
+                    "Roll": 0,
+                    "MinDistance": 0.02,
+                    "MaxDistance": 10,
+                    "DrawDebugPoints": true,
+                    "ExternalController": true,
+                    "UpdateFrequency": 15
+                },
+                "DistanceDown": {
+                    "SensorType": 5,
+                    "Enabled": true,
+                    "X": 0.03,
+                    "Y": 0.0,
+                    "Z": 0.04,
+                    "Yaw": 0,
+                    "Pitch": -90,
+                    "Roll": 0,
+                    "MinDistance": 0.02,
+                    "MaxDistance": 10,
+                    "DrawDebugPoints": true,
+                    "ExternalController": true,
+                    "UpdateFrequency": 15
+                }
+            },
+            "Cameras": {
+                "LeftFront": {
+                    "CaptureSettings": [
+                        {
+                            "ImageType": 0,
+                            "Width": 640,
+                            "Height": 480,
+                            "FOV_Degrees": 67.4
+                        }
+                    ],
+                    "X": 0.12,
+                    "Y": -0.08,
+                    "Z": -0.04,
+                    "Yaw": -45,
+                    "Pitch": 0,
+                    "Roll": 0
+                },
+                "RightFront": {
+                    "CaptureSettings": [
+                        {
+                            "ImageType": 0,
+                            "Width": 640,
+                            "Height": 480,
+                            "FOV_Degrees": 67.4
+                        }
+                    ],
+                    "X": 0.12,
+                    "Y": 0.08,
+                    "Z": -0.04,
+                    "Yaw": 45,
+                    "Pitch": 0,
+                    "Roll": 0
+                },
+                "LeftBack": {
+                    "CaptureSettings": [
+                        {
+                            "ImageType": 0,
+                            "Width": 640,
+                            "Height": 480,
+                            "FOV_Degrees": 67.4
+                        }
+                    ],
+                    "X": -0.12,
+                    "Y": -0.08,
+                    "Z": -0.04,
+                    "Yaw": -135,
+                    "Pitch": 0,
+                    "Roll": 0
+                },
+                "RightBack": {
+                    "CaptureSettings": [
+                        {
+                            "ImageType": 0,
+                            "Width": 640,
+                            "Height": 480,
+                            "FOV_Degrees": 67.4
+                        }
+                    ],
+                    "X": -0.12,
+                    "Y": 0.08,
+                    "Z": -0.04,
+                    "Yaw": 135,
+                    "Pitch": 0,
+                    "Roll": 0
+                },
+                "DownFront": {
+                    "CaptureSettings": [
+                        {
+                            "ImageType": 0,
+                            "Width": 640,
+                            "Height": 480,
+                            "FOV_Degrees": 67.4
+                        }
+                    ],
+                    "X": 0.06,
+                    "Y": 0.0,
+                    "Z": 0.04,
+                    "Yaw": 0,
+                    "Pitch": -90,
+                    "Roll": 0
+                },
+                "DownBack": {
+                    "CaptureSettings": [
+                        {
+                            "ImageType": 0,
+                            "Width": 640,
+                            "Height": 480,
+                            "FOV_Degrees": 67.4
+                        }
+                    ],
+                    "X": -0.06,
+                    "Y": 0.0,
+                    "Z": 0.04,
+                    "Yaw": 0,
+                    "Pitch": -90,
+                    "Roll": 0
+                }
+            },
+            "Parameters": {
+                "COM_OBS_AVOID": 0,
+                "EKF2_AID_MASK": 24,
+                "EKF2_HGT_MODE": 0,
+                "EKF2_ANGERR_INIT": 0.01,
+                "EKF2_MAG_TYPE": 5,
+                "SENS_IMU_MODE": 1,
+                "NAV_RCL_ACT": 0,
+                "NAV_DLL_ACT": 0
+            },
+            "LockStep": true,
+            "UseSerial": false,
+            "ControlPortLocal": 14030,
+            "ControlPortRemote": 14280,
+            "ControlIp": "remote"
+        }
+    }
+}
